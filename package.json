@@ -1,7 +1,7 @@
 {
   "name": "agentclinic",
   "version": "0.1.0",
-  "description": "AgentClinic - TypeScript project",
+  "description": "AgentClinic - Productivity app with LLM-powered task management",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -11,9 +11,17 @@
   "keywords": [],
   "author": "andrewnielsen1989",
   "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
   "devDependencies": {
+    "@types/inquirer": "^8.2.10",
     "@types/node": "^20.0.0",
-    "typescript": "^5.0.0",
-    "ts-node": "^10.9.0"
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
   }
 }
