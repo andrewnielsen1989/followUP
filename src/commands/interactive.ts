@@ -15,7 +15,7 @@ function now(): string {
 
 export async function mainMenu(): Promise<void> {
   while (true) {
-    display.printHeader('AgentClinic');
+    display.printHeader('followUP');
 
     const allItems = store.workItems.getAll();
     const allTasks = store.tasks.getAll();

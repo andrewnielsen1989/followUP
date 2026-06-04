@@ -1,7 +1,7 @@
 {
-  "name": "agentclinic",
+  "name": "followup",
   "version": "0.1.0",
-  "description": "AgentClinic - Productivity app with LLM-powered task management",
+  "description": "followUP - AI-powered follow-up and task management CLI",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",

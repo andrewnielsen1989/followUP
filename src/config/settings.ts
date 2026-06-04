@@ -3,7 +3,7 @@ import path from 'path';
 import os from 'os';
 import { Config } from '../models/types';
 
-export const DATA_DIR = path.join(os.homedir(), '.agentclinic');
+export const DATA_DIR = path.join(os.homedir(), '.followup');
 const CONFIG_FILE = path.join(DATA_DIR, 'config.json');
 
 const DEFAULTS: Config = {
